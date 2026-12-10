@@ -139,6 +139,14 @@ function showFieldErrors(form, errors) {
     }
 }
 
+// آیا شیء خطاها حداقل یک خطا دارد؟
+function hasErrors(errors) {
+    for (var key in errors) {
+        return true;
+    }
+    return false;
+}
+
 // ---------- ساخت HTML قطعه‌های تکراری ----------
 
 // گزینه‌های لیست دسته‌بندی؛ firstLabel متن گزینه اول است (مثلاً «همه دسته‌بندی‌ها»)

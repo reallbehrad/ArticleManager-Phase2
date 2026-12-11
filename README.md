@@ -59,12 +59,13 @@
 ارتباط بخش‌ها با شناسهٔ یکتا (مثل `u2`، `a1`، `c3`) است و ساختار در همهٔ صفحات یکسان استفاده می‌شود.
 
 ## Git
+آدرس مخزن: https://github.com/reallbehrad/ArticleManager-Phase2
+
 ```
+git clone https://github.com/reallbehrad/ArticleManager-Phase2.git
 git log --oneline          # دیدن تاریخچه
-git remote add origin <آدرس مخزن GitHub شما>
-git push -u origin main
 ```
-تاریخچهٔ Commitها همان مراحل واقعی ساخت پروژه است. ایمیل نویسندهٔ Commitها یک مقدار جایگزین است و در صورت نیاز با `git config user.email` عوض می‌شود.
+تاریخچهٔ Commitها همان مراحل واقعی ساخت پروژه است. ایمیل نویسندهٔ Commitها یک مقدار جایگزین است.
 
 ## آزمون خودکار (اختیاری)
 با Node.js و playwright: `node tests/run-tests.js`
